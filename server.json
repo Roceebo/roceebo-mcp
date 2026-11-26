@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.roceebo/roceebo",
+  "title": "Roceebo",
+  "description": "Roceebo receipts and expenses: read, plus edits, receipts and budgets you approve in Roceebo.",
+  "repository": {
+    "url": "https://github.com/Roceebo/roceebo-mcp",
+    "source": "github"
+  },
+  "version": "1.1.0",
+  "websiteUrl": "https://roceebo.com",
+  "icons": [
+    {
+      "src": "https://roceebo.com/icons/roceebo-512.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://roceebo.com/mcp"
+    }
+  ]
+}
