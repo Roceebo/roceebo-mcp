@@ -9,7 +9,7 @@ This repository holds public plugin documentation and metadata only. It does not
 - Terms: https://roceebo.com/terms
 - Support: https://roceebo.com/support and Roceebo@gmail.com
 - Icon: [roceebo-512.png](roceebo-512.png) or https://roceebo.com/icons/roceebo-512.png
-- Official MCP Registry: `com.roceebo/roceebo` version 1.1.0
+- Official MCP Registry: `com.roceebo/roceebo` version 1.1.1
 
 ## Connect Roceebo to an AI app
 
@@ -114,6 +114,6 @@ These appear only after the connection is granted write access. Except for statu
 
 ## Official registry metadata
 
-`server.json` in this repository mirrors the official MCP Registry entry for `com.roceebo/roceebo` version 1.1.0.
+`server.json` in this repository mirrors the official MCP Registry entry for `com.roceebo/roceebo` version 1.1.1.
 
 Search: https://registry.modelcontextprotocol.io/v0.1/servers?search=com.roceebo/roceebo
